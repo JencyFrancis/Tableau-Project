@@ -31,7 +31,3 @@ Price goes up as the number of bedrooms goes up, while competition goes down. Th
 **Skills used**
 
 Excel data source, table joins, calculated averages and distinct counts, converting measures to dimensions, filters, time series, maps and dashboard layout.
-
-**Notes**
-
-The data is from 2016, so it is not current. Airbnb publishes newer data every month, which would be a good way to extend this project. There are also many columns I did not use, such as weekly and monthly prices, cleaning fees and review scores.
